@@ -3,7 +3,7 @@ import {createContext, useState} from 'react';
 //add antonions API here
 
      const baseUrl = https://flvossdasqaixdzuphke.supabase.com
-     const token = process.env.REACT_APP_SUPABASE_KEY
+     const token = process.env.VITE_API_KEY
 export const rpgContext = createContext();
 
 export default function RpgProvider(props){
