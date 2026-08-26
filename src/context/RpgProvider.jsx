@@ -10,6 +10,8 @@ export default function RpgProvider(props){
 
         const [player, setPlayer] = useState({})
 
+        
+
         return(<rpgContext.Provider value={{player, setPlayer}}>
             {props.children}
         </rpgContext.Provider>)
